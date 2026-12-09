@@ -61,6 +61,6 @@ No specific model is used in this theoretical presentation. Any model named in t
 
 ## Notes
 
-- Narration: TODO (write: human voice / AI voice).
+- Narration: human voice 
 - AI tools were used to help prepare slides and notes; the authors reviewed them for accuracy.
 - No secrets or personal data are included.
