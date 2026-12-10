@@ -14,7 +14,7 @@ Basic 40-minute theoretical presentation combining **A19 – AI Agents and Tool 
 | Item | URL |
 |---|---|
 | GitHub repository | https://github.com/vistula-team-project-73238/a19-a20-local-ai-agents |
-| YouTube recording (unlisted is fine) | TODO: paste the unlisted YouTube link here after upload |
+| YouTube recording (unlisted is fine) | https://youtu.be/OC9rmN_GzOo
 | Editable PowerPoint (.pptx) | https://github.com/vistula-team-project-73238/a19-a20-local-ai-agents/blob/main/presentation.pptx |
 
 ## Learning objectives
